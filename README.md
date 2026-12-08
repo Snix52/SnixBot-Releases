@@ -1,9 +1,9 @@
 # SnixBot
 
-**Güncel sürüm: 1.3.98.1**
+**Güncel sürüm: 1.3.98.2**
 
-[**SnixBot 1.3.98.1 kurulumunu indir**](https://github.com/Snix52/SnixBot-Releases/releases/download/v1.3.98.1/SnixBot-1.3.98.1.exe)
+[**SnixBot 1.3.98.2 kurulumunu indir**](https://github.com/Snix52/SnixBot-Releases/releases/download/v1.3.98.2/SnixBot-1.3.98.2.exe)
 
-[Sürüm notları / Release notes](https://github.com/Snix52/SnixBot-Releases/releases/tag/v1.3.98.1)
+[Sürüm notları / Release notes](https://github.com/Snix52/SnixBot-Releases/releases/tag/v1.3.98.2)
 
 SnixBot Windows yayınları. Bu depo yalnız dağıtım dosyalarını içerir.
